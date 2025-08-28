@@ -1,0 +1,9 @@
+## SQL Answers
+**1. Create a new database called `salesDB`:**
+```sql
+CREATE DATABASE salesDB
+##NOTE:Comand will fail if file already exists.
+**2. Drop database caled 'demo'
+```sql
+DROP DATABASE demo
+##NOTE: Command will permanently delete the database and all its data.
